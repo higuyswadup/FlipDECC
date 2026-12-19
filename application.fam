@@ -1,0 +1,8 @@
+App(
+    appid="flipdecc",
+    name="FlipDECC",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="flipdecc_app",
+    requires=["gui"],
+    stack_size=2048,
+)
